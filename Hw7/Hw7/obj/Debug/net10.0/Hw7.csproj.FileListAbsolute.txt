@@ -1,0 +1,15 @@
+C:\Users\metet\Desktop\C#\Hw7\Hw7\bin\Debug\net10.0\Hw7.exe
+C:\Users\metet\Desktop\C#\Hw7\Hw7\bin\Debug\net10.0\Hw7.deps.json
+C:\Users\metet\Desktop\C#\Hw7\Hw7\bin\Debug\net10.0\Hw7.runtimeconfig.json
+C:\Users\metet\Desktop\C#\Hw7\Hw7\bin\Debug\net10.0\Hw7.dll
+C:\Users\metet\Desktop\C#\Hw7\Hw7\bin\Debug\net10.0\Hw7.pdb
+C:\Users\metet\Desktop\C#\Hw7\Hw7\obj\Debug\net10.0\Hw7.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\metet\Desktop\C#\Hw7\Hw7\obj\Debug\net10.0\Hw7.AssemblyInfoInputs.cache
+C:\Users\metet\Desktop\C#\Hw7\Hw7\obj\Debug\net10.0\Hw7.AssemblyInfo.cs
+C:\Users\metet\Desktop\C#\Hw7\Hw7\obj\Debug\net10.0\Hw7.csproj.CoreCompileInputs.cache
+C:\Users\metet\Desktop\C#\Hw7\Hw7\obj\Debug\net10.0\Hw7.dll
+C:\Users\metet\Desktop\C#\Hw7\Hw7\obj\Debug\net10.0\refint\Hw7.dll
+C:\Users\metet\Desktop\C#\Hw7\Hw7\obj\Debug\net10.0\Hw7.pdb
+C:\Users\metet\Desktop\C#\Hw7\Hw7\obj\Debug\net10.0\Hw7.genruntimeconfig.cache
+C:\Users\metet\Desktop\C#\Hw7\Hw7\obj\Debug\net10.0\ref\Hw7.dll
+C:\Users\metet\Desktop\C#\Hw7\Hw7\obj\Debug\net10.0\Hw7.csproj.Up2Date
